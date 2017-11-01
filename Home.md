@@ -1,1 +1,1 @@
-Welcome to the imaginary_project wiki!
+Диаграмма Гантера: https://drive.google.com/open?id=0BxFpVAYulOZnaEZlMHpLbWdoeEk
